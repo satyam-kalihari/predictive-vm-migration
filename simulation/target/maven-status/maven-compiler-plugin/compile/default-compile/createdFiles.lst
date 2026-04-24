@@ -1,0 +1,5 @@
+com\vmmigration\MainSimulation.class
+com\vmmigration\DataCollector.class
+com\vmmigration\PredictiveMainSimulation.class
+com\vmmigration\PredictiveMigration.class
+com\vmmigration\SageMakerClient.class
